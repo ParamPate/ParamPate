@@ -1,21 +1,21 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0EA5E9,100:0369A1&height=220&section=header&text=Param%20Patel&fontSize=42&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%2B%20Computer%20Vision&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:A855F7,100:7E22CE&height=220&section=header&text=Param%20Patel&fontSize=42&fontColor=F3E8FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%2B%20Computer%20Vision&descAlignY=55&descSize=18)
 
 <a href="https://github.com/ParamPate">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=560&lines=Software+Engineer+%7C+AI+%2B+Computer+Vision;University+of+Toronto+%C2%B7+Software+Engineering;Building+systems+that+see+and+think" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C084FC&center=true&vCenter=true&width=560&lines=Software+Engineer+%7C+AI+%2B+Computer+Vision;University+of+Toronto+%C2%B7+Software+Engineering;Building+systems+that+see+and+think" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![University of Toronto](https://img.shields.io/badge/University%20of%20Toronto-Honours%20B.Sc.%20Software%20Engineering%20(Co--op)-0284C7?style=flat-square&logo=google-scholar&logoColor=white)
-![Location](https://img.shields.io/badge/Toronto,%20ON-0C4A6E?style=flat-square&logo=googlemaps&logoColor=white)
+![University of Toronto](https://img.shields.io/badge/University%20of%20Toronto-Honours%20B.Sc.%20Software%20Engineering%20(Co--op)-9333EA?style=flat-square&logo=google-scholar&logoColor=white)
+![Location](https://img.shields.io/badge/Toronto,%20ON-581C87?style=flat-square&logo=googlemaps&logoColor=white)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://parampate.github.io/Personal-Website/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0C4A6E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/param-patel-9589b226a/)
-[![Email](https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:para.patel@mail.utoronto.ca)
+[![Portfolio](https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=githubpages&logoColor=white)](https://parampate.github.io/Personal-Website/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-581C87?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/param-patel-9589b226a/)
+[![Email](https://img.shields.io/badge/Email-9333EA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:para.patel@mail.utoronto.ca)
 <br/>
 </div>
 
@@ -239,6 +239,6 @@ An Android artifact management app for the Toronto Asian Art Museum.
 
 *"Build systems that see and think."*
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0EA5E9,100:0369A1&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:A855F7,100:7E22CE&height=120&section=footer)
 
 </div>
